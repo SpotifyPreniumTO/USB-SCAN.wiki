@@ -1,0 +1,33 @@
+# Présentation de python
+
+python est un langage de programmation open source, utilisé dans divers domaines tels que le dév  de logiciel, l'analyse de donnée et le machine learning
+
+# Installation IDE ( environnement de dev intégrer )
+
+un IDE est une application logiciel qui regroupe tous les outils nécessaire pour le dév de logiciel
+
+# Installation de PyCharmMiscProject 
+
+1. On vas sur leurs site officielle 
+2. On installe pour notre système ( Windows, macOS, Linux)
+3. On double clique pour lance le .exe de Pycharm et on suis la procédure d'installation
+4. On commence a codé
+
+# Présentation de Github
+
+L’utilité première de GitHub, c’est de gérer et collaborer sur du code source grâce au système de contrôle de version Git.
+
+# Lien utile 
+
+Github : https://github.com/
+
+Pycharm : https://www.jetbrains.com/fr-fr/  
+
+# Exemple de programme 
+
+nom = input("Quel est ton nom ? ")
+print("Bonjour, " + nom + " !")
+
+
+
+

@@ -19,11 +19,11 @@ L’utilité première de GitHub, c’est de gérer et collaborer sur du code so
 
 # Lien utile 
 
-Github : https://github.com/
+[Github](https://github.com/)
 
-Pycharm : https://www.jetbrains.com/fr-fr/
+[Pycharm](https://www.jetbrains.com/fr-fr/)
 
-Mémento python 3 : [Mémento python 3](https://scouv.lisn.upsaclay.fr/python-memento/memento-python3-fr-latest.pdf)
+[Mémento python 3](https://scouv.lisn.upsaclay.fr/python-memento/memento-python3-fr-latest.pdf)
 
 # Exemple de programme 
 

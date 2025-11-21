@@ -4,7 +4,7 @@ python est un langage de programmation open source, utilisé dans divers domaine
 
 # Installation IDE ( environnement de dev intégrer )
 
-un IDE est une application logiciel qui regroupe tous les outils nécessaire pour le dév de logiciel
+Un IDE est une application logiciel qui regroupe tous les outils nécessaire pour le dév de logiciel
 
 # Installation de PyCharmMiscProject 
 
@@ -23,7 +23,8 @@ Github : https://github.com/
 
 Pycharm : https://www.jetbrains.com/fr-fr/
 
-Mémento Python 3 : https://scouv.lisn.upsaclay.fr/python-memento/memento-python3-fr-latest.pdf
+Mémento python 3 : [Mémento python 3](https://scouv.lisn.upsaclay.fr/python-memento/memento-python3-fr-latest.pdf)
+
 # Exemple de programme 
 
 nom = input("Quel est ton nom ? ")

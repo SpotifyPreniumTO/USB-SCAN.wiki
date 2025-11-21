@@ -23,7 +23,7 @@ Github : https://github.com/
 
 Pycharm : https://www.jetbrains.com/fr-fr/
 
-Mémento Python 3 : https://scouv.lisn.upsaclay.fr/pyhon-memento/memento-python3-fr-latest.pdf
+Mémento Python 3 : https://scouv.lisn.upsaclay.fr/python-memento/memento-python3-fr-latest.pdf
 
 # Exemple de programme 
 

@@ -30,11 +30,36 @@ L’utilité première de GitHub, c’est de gérer et collaborer sur du code so
 - Types Conteneurs : **lis, tuple, str, bytes, dict, set, frozenset**
 
 - Identificateurs : 
+
 **◽ accents possibles mais a eviter**
+
 **◽ mots cles du langage interdits**
+
 **◽ distinction casse min/MAJ**
 
 - Variables & Affectation : 
+
+**x=1.2+8+sin(y)**
+
+**a=b=c=0 affectation à la même valeur**
+
+**y,z,r=9,7,0 affectations multiples**
+
+**a,b=b,a échange de valeurs**
+
+**a,b=seq dépaquetage de séquence**
+
+***a,b=seq en élément et liste**
+:
+**x+=3 incrémentation ⇔ x=x+3**
+
+**x-=2 décrémentation ⇔ x=x-2**
+
+**x=Nonevaleur constante « non défini »**
+
+**del x suppression du nom x**
+
+Conversions : **int, float, round, bool, str, chr, repr, bytes, list, dict, set, type** 
 
 
 # Exemple de programme 

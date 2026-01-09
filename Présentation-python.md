@@ -62,6 +62,8 @@ L’utilité première de GitHub, c’est de gérer et collaborer sur du code so
 Conversions : **int, float, round, bool, str, chr, repr, bytes, list, dict, set, type** 
 
 
+
+
 # Exemple de programme 
 
 nom = input("Quel est ton nom ? ")

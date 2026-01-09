@@ -25,10 +25,23 @@ L’utilité première de GitHub, c’est de gérer et collaborer sur du code so
 
 [Mémento python 3](https://scouv.lisn.upsaclay.fr/python-memento/memento-python3-fr-latest.pdf)
 
+- Types de Base : **int, float, bool, str, bytes**
+
+- Types Conteneurs : **lis, tuple, str, bytes, dict, set, frozenset**
+
+- Identificateurs : 
+**◽ accents possibles mais a eviter**
+**◽ mots cles du langage interdits**
+**◽ distinction casse min/MAJ**
+
+- Variables & Affectation : 
+
+
 # Exemple de programme 
 
 nom = input("Quel est ton nom ? ")
 print("Bonjour, " + nom + " !")
+
 
 
 

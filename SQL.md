@@ -10,5 +10,7 @@ SQLite = une version plus simple de la version de base
 
 [Installer SQLite](https://sqlite.org/)
 
-# Exemple de programme
+# [Memento SQL](https://antoinepernot.fr/data/Memento-SQL.pdf) 
+
+
 

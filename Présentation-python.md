@@ -16,7 +16,7 @@ Un IDE est une application logiciel qui regroupe tous les outils nécessaire pou
 # Présentation de Github
 
 L’utilité première de GitHub, c’est de gérer et collaborer sur du code source grâce au système de contrôle de version Git.
-
+ 
 # Lien utile 
 
 [Github](https://github.com/)
@@ -87,6 +87,8 @@ L’utilité première de GitHub, c’est de gérer et collaborer sur du code so
 
 nom = input("Quel est ton nom ? ")
 print("Bonjour, " + nom + " !")
+
+# Programmation objet
 
 
 

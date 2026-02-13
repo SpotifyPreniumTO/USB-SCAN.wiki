@@ -90,6 +90,9 @@ print("Bonjour, " + nom + " !")
 
 # Programmation objet
 
+Un objet est une structure qui regroupe des données (propriétés) et les actions qu’on peut effectuer sur ces données (méthodes). C’est un concept fondamental de la programmation orientée objet qui permet de représenter des éléments du monde réel dans le code.
+
+
 
 
 

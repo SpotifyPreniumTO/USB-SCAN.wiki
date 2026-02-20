@@ -100,7 +100,17 @@ La programmation objet regroupe les donné et les actions
 
 **EXEMPLE RAPIDE**
 
-class Chien:
+class class Chien:
+    
+    def __init__(self, nom, age):
+       
+        self.nom = nom
+       
+        self.age = age
+    
+    def aboyer(self):
+        
+        print(f"{self.nom} dit: Woof!")Chien:
     
     def __init__(self, nom, age):
        

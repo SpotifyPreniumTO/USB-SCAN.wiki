@@ -90,7 +90,7 @@ print("Bonjour, " + nom + " !")
 
 # Programmation objet
 
-Explication simple de programmation objet : c'est comme un model de CV auquel chacun apporte ca variante de ce même model 
+**Explication simple de programmation objet** : c'est comme un model de CV auquel chacun apporte ca variante de ce même model 
 
 La programmation objet regroupe les donné et les actions
 

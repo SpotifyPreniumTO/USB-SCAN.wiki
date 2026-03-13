@@ -6,6 +6,8 @@ SQL = langage de gestion standardiser de base de donnée
 
 SQLite = une version plus simple de la version de base
 
+cursor.execute = execute une commande SQL
+
 # Installer SQlite
 
 [Installer SQLite](https://sqlite.org/)

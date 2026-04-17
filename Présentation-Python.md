@@ -101,6 +101,7 @@ La programmation objet regroupe les données et les actions.
 
 **EXEMPLE RAPIDE**
 
+Création de la class chien :
 ```python
 class Chien:
     

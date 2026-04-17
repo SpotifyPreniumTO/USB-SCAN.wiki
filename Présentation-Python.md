@@ -118,6 +118,7 @@ class Chien:
 
 # Utilisation
 
+Instanciation de la class Chien : 
 ```python
 rex = Chien("Rex", 3)
 

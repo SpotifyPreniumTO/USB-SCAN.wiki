@@ -85,10 +85,10 @@ L’utilité première de GitHub, c’est de gérer et collaborer sur du code so
 - Fichiers **f = open, f.write(),f.writelines(),f.read(),f.readlines(),f.readline(),f.close(),f.flush(),f.truncate(),f.tell(),f.seek()**
 
 # Exemple de programme 
-
+```python
 nom = input("Quel est ton nom ? ")
 print("Bonjour, " + nom + " !")
-
+```
 # Programmation objet
 
 **LES RAISONS DE LA PROGRAMMATION OBJET**

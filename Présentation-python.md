@@ -1,23 +1,24 @@
-# Présentation de python
+# Présentation de Python
 
-python est un langage de programmation open source, utilisé dans divers domaines tels que le dév  de logiciel, l'analyse de donnée et le machine learning
+Python est un langage de programmation open source, utilisé dans divers domaines tels que le dév de logiciel, l'analyse de données et le machine learning.
 
-# Installation IDE ( environnement de dev intégrer )
+# Installation IDE (environnement de dev intégré)
 
-Un IDE est une application logiciel qui regroupe tous les outils nécessaire pour le dév de logiciel
+Un IDE est une application logicielle qui regroupe tous les outils nécessaires pour le dév de logiciel.
 
-# Installation de PyCharmMiscProject 
+# Installation de PyCharmMiscProject
 
-1. On vas sur leurs site officielle 
-2. On installe pour notre système ( Windows, macOS, Linux)
-3. On double clique pour lance le .exe de Pycharm et on suis la procédure d'installation
-4. On commence a codé
+1. On va sur leur site officiel
+2. On installe pour notre système (Windows, macOS, Linux)
+3. On double-clique pour lancer le .exe de PyCharm et on suit la procédure d'installation
+4. On commence à coder
 
-# Présentation de Github
+# Présentation de GitHub
 
 L’utilité première de GitHub, c’est de gérer et collaborer sur du code source grâce au système de contrôle de version Git.
+
+# Lien utile
  
-# Lien utile 
 
 [Github](https://github.com/)
 
